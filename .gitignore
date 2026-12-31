@@ -1,0 +1,10 @@
+.env
+*.db
+*.db-wal
+*.db-shm
+.user_id
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
